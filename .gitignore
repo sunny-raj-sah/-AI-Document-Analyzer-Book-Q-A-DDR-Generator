@@ -1,0 +1,126 @@
+# ================================
+
+# Node.js Dependencies
+
+# ================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+
+# Environment Variables
+
+# ================================
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ================================
+
+# Logs
+
+# ================================
+
+logs
+*.log
+
+# ================================
+
+# Runtime Data
+
+# ================================
+
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ================================
+
+# Coverage Directory
+
+# ================================
+
+coverage/
+
+# ================================
+
+# Build Outputs
+
+# ================================
+
+# React build
+
+frontend/build/
+
+# Next / Vite / other builds
+
+dist/
+out/
+
+# ================================
+
+# Temporary Files
+
+# ================================
+
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# ================================
+
+# Uploaded Files (Backend)
+
+# ================================
+
+backend/uploads/
+uploads/
+
+# ================================
+
+# OS Generated Files
+
+# ================================
+
+.DS_Store
+Thumbs.db
+
+# ================================
+
+# Editor / IDE Files
+
+# ================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================
+
+# Node Package Lock (optional)
+
+# ================================
+
+# Uncomment if you do not want to track lock files
+
+# package-lock.json
+
+# yarn.lock
+
+# ================================
+
+# Test / Debug Files
+
+# ================================
+
+*.test.js
+*.spec.js
